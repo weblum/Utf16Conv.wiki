@@ -11,4 +11,4 @@ and here I am checking out the facilities. You will find that the central algori
 code is included in this project.
 
 The real and main reason for this repository is not the program, which is rather simple-minded and certainly
-not innovative in any sense. The real reason it for me to learn how to use Git and GitHub.
+not innovative in any sense. The real reason is for me to learn how to use Git and GitHub.
